@@ -1,0 +1,12 @@
+# Claude local config (contains auth tokens — never commit)
+.claude/
+
+# macOS
+.DS_Store
+
+# Environment files
+.env
+.env.*
+
+# Local notes
+*.local.md
